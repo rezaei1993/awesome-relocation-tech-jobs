@@ -41,25 +41,25 @@ Fresh **Relocation** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Relocation jobs from Jaabz
 
-_Auto-updated · UTC **2026-11-28 15:53** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
+_Auto-updated · UTC **2026-11-29 15:56** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Product Engineer (Mid/Senior/Lead) – AI-Native Platform / London Hybrid | owen thomas / b corp™ | UNITED KINGDOM | 2026-11-28 15:50 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315481-x9-product-engineers-mid-senior-lead-tech-agnostic-go-python-jvm-ts-rust-kotlin-production-agentic-ai-london-hybrid-3-days-aps80-140k-equity-visa-relocate) |
-| Engineering Manager, Payments | Distribusion Technologies | GERMANY | 2026-11-28 15:13 UTC | relocation | [Apply](https://jaabz.com/jobs/315469-engineering-manager-payments-all-genders) |
-| Senior 3D Artist | Scorewarrior | CYPRUS | 2026-11-28 14:44 UTC | relocation | [Apply](https://jaabz.com/jobs/315464-senior-3d-artist) |
-| Computer Vision Engineer – Defence AI | Helsing | UNITED KINGDOM | 2026-11-28 14:14 UTC | relocation | [Apply](https://jaabz.com/jobs/315456-staff-ai-research-engineer-3d-computer-vision) |
-| Senior / Staff Product Engineer – Production Agentic AI (London Relocation) | owen thomas / b corp™ | UNITED KINGDOM | 2026-11-28 13:58 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315447-senior-staff-product-engineers-tech-agnostic-production-agentic-ai-european-relocation-to-london-aps100k-aps200k-equity-aps15k-relocation-package-family-visa-sponsorship) |
-| Quality Engineering Manager | hadrian | United States | 2026-11-28 13:57 UTC | relocation | [Apply](https://jaabz.com/jobs/315445-quality-engineering-manager) |
-| Data Engineer II - Remote Opportunity | torentify | United States | 2026-11-28 13:51 UTC | relocation | [Apply](https://jaabz.com/jobs/315440-data-engineer-ii-remote-opportunity) |
-| Digital Marketing Campaign Analyst | Cognizant | PORTUGAL | 2026-11-28 13:45 UTC | relocation | [Apply](https://jaabz.com/jobs/315444-dutch-digital-marketing-campaign-analyst-paid-media-video-streaming) |
-| Reinforcement Learning Engineer | redpine | SWEDEN | 2026-11-28 13:33 UTC | relocation | [Apply](https://jaabz.com/jobs/315437-rl-engineer) |
-| Senior Product Engineer (Python/Go) | owen thomas / b corp™ | UNITED KINGDOM | 2026-11-28 13:20 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/311220-senior-product-engineer-python-go-ts-production-agentic-ai-b2c-start-up-series-a-aps100k-aps250k-equity-london-5-days-visa-sponsorship-relocation) |
-| Chief, IT Operations – Information Management Office | US Army Corps of Engineers | GERMANY | 2026-11-28 12:55 UTC | relocation | [Apply](https://jaabz.com/jobs/315420-supervisory-it-specialist) |
-| FPGA Engineer Intern | Optiver | United States | 2026-11-28 12:51 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315415-fpga-engineer-intern-summer-2027-chicago) |
-| Senior Software Engineer – Real-Time Embedded & Application Software | rtx | United States | 2026-11-28 12:50 UTC | relocation | [Apply](https://jaabz.com/jobs/315416-software-engineer-pythoncc) |
-| Mobile Application Developer Intern | extramus.eu | ITALY | 2026-11-28 12:37 UTC | relocation | [Apply](https://jaabz.com/jobs/243823-application-development) |
-| Product Engineer (Mid/Senior/Lead) – AI-Native Platform / London Hybrid | owen thomas / b corp™ | UNITED KINGDOM | 2026-11-28 12:36 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315408-x9-product-engineers-mid-senior-lead-tech-agnostic-go-python-jvm-ts-rust-kotlin-production-agentic-ai-london-hybrid-3-days-aps80-140k-equity-visa-relocate) |
+| Mechanical Production Engineer - Modification Group | amac aerospace switzerland ag | SWITZERLAND | 2026-11-29 15:45 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315960-mechanical-production-engineer-modification-group) |
+| Principal Brand Designer | Ramp | United States | 2026-11-29 15:31 UTC | relocation | [Apply](https://jaabz.com/jobs/315953-principal-brand-designer) |
+| Client Systems Engineer | Epic | United States | 2026-11-29 15:29 UTC | relocation | [Apply](https://jaabz.com/jobs/315952-client-systems-engineer) |
+| AI Engineer / LLM Engineer / Data Scientist – Hybrid – Tokyo, Japan | Superstars | JAPAN | 2026-11-29 15:28 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315944-weare-hiring-ai-engineers-llm-engineers-data-scientists-d-ayen6maayen12m-yearly-d-tokyo-japan-hybrid-d-visa-sponsorship-relocation-support-available) |
+| Data Engineer, Data Analyst & IT Consultant – Tokyo, Japan | Superstars | JAPAN | 2026-11-29 15:14 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315939-d-weare-hiring-data-engineers-data-analysts-it-consultants-d-ayen5maayen15m-d-tokyo-japan-hybridremote-d-visa-sponsorship-relocation-support-available) |
+| Senior Software Engineer | GreenFlux | — | 2026-11-29 15:04 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315926-senior-software-engineer) |
+| Junior Software Developer – The Groves Mobile App (AI-Assisted) | sihamco | SAUDI ARABIA | 2026-11-29 13:40 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315905-junior-software-developer) |
+| Software Test & Verification Engineer (Experienced/Senior) | Boeing | United States | 2026-11-29 13:36 UTC | relocation | [Apply](https://jaabz.com/jobs/315903-software-test-verification-engineer-experiencedsenior) |
+| Junior Software Developer (Mobile & Platform) | sihamco | SAUDI ARABIA | 2026-11-29 12:45 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315880-junior-software-developer) |
+| Software Engineer – Real-Time Embedded Systems | rtx | United States | 2026-11-29 12:43 UTC | relocation | [Apply](https://jaabz.com/jobs/315883-software-engineer-ii-java-python) |
+| Senior Backend Software Engineer | Cricut | United States | 2026-11-29 12:41 UTC | relocation | [Apply](https://jaabz.com/jobs/315885-lead-software-engineer-apiagentic) |
+| Verification Engineer – Computer Vision ASIC | Qualcomm | IRELAND | 2026-11-29 12:40 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315881-eva-design-verification-engineer-senior-cork-ireland) |
+| Junior Software Developer | sihamco | SAUDI ARABIA | 2026-11-29 12:39 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315875-junior-software-developer) |
+| Product Engineer | owen thomas / b corp™ | UNITED KINGDOM | 2026-11-29 12:34 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315871-x9-product-engineers-mid-senior-lead-tech-agnostic-go-python-jvm-ts-rust-kotlin-production-agentic-ai-london-hybrid-3-days-aps80-140k-equity-visa-relocate) |
+| Performance Software Engineer | cern | SWITZERLAND | 2026-11-29 12:33 UTC | relocation | [Apply](https://jaabz.com/jobs/315873-software-engineer-in-physics-simulation-it-ce-pse-2026-167-grap) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
