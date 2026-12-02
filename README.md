@@ -41,25 +41,25 @@ Fresh **Relocation** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Relocation jobs from Jaabz
 
-_Auto-updated · UTC **2026-11-30 19:50** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
+_Auto-updated · UTC **2026-12-02 03:48** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Algorithmic Software Engineer – Backend / Optimization | Zalando | GERMANY | 2026-11-30 19:37 UTC | relocation | [Apply](https://jaabz.com/jobs/316743-algorithmic-software-engineer-juniormid-level-all-genders) |
-| Junior Talent Acquisition Manager (m/f/d) â Blue Collar & High Volume Recruiting | limehome | GERMANY | 2026-11-30 19:31 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/316740-junior-talent-acquisition-manager-mfd-a-blue-collar-high-volume-recruiting) |
-| Founding Full-Stack Engineer | dex | United States | 2026-11-30 19:20 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/257203-founding-full-stack-engineer-up-to-220k) |
-| Senior Machine Learning Engineering Manager (ADAS) | wayve | ISRAEL | 2026-11-30 19:19 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/291400-machine-learning-engineering-manager-adas) |
-| Security Engineer | bitvavo | NETHERLANDS | 2026-11-30 19:18 UTC | relocation | [Apply](https://jaabz.com/jobs/316724-product-security-engineer-open-to-amsterdam-or-london) |
-| Site Reliability Engineer | Radley James | SINGAPORE | 2026-11-30 19:11 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/316723-site-reliability-engineer-electronic-trading) |
-| Lead Analytics Engineer | MSD | INDIA | 2026-11-30 19:03 UTC | relocation | [Apply](https://jaabz.com/jobs/316672-lead-analytics-engineer) |
-| Head of Growth Marketing | consultport | GERMANY | 2026-11-30 19:00 UTC | relocation | [Apply](https://jaabz.com/jobs/283188-growth-marketing-lead) |
-| Senior Data Science & AI Manager | Axelon Services Corporation | United States | 2026-11-30 18:57 UTC | relocation | [Apply](https://jaabz.com/jobs/316667-digital-technology-data-scientist-lead) |
-| Site Reliability Engineer | TalentAlly | United States | 2026-11-30 18:56 UTC | relocation | [Apply](https://jaabz.com/jobs/316656-site-reliability-engineer) |
-| Production Engineer – Mechanical/Robotic | aoi | United States | 2026-11-30 18:51 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/316662-production-engineer-mechanicalrobotic) |
-| Senior Forensics Engineer | wayve | United States | 2026-11-30 18:49 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/316659-senior-forensics-engineer) |
-| ServiceNow GenAI Engineer  â (Relocation Provided) | Wypoon Technologies | NETHERLANDS | 2026-11-30 18:48 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/274300-servicenow-genai-engineer-a-relocation-provided) |
-| Senior Autonomy Performance Engineer (Robotaxi Performance Operating System) | wayve | UNITED KINGDOM | 2026-11-30 18:43 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/282268-tech-lead-autonomy-performance-robotaxi) |
-| Senior Engineering Manager, Site Reliability Engineering (SRE) | wayve | United States | 2026-11-30 18:41 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/280621-sre-manager-vehicle-software) |
+| Sales Engineer - DACH Region | brevo | GERMANY | 2026-12-02 03:43 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317997-sales-engineer-enterprise-dach) |
+| Senior Research Scientist – Robotics & Physical AI | the jam l people in robotics | United States | 2026-12-02 02:27 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317983-senior-research-scientist-l-robotics-physical-ai) |
+| Senior Cybersecurity Systems Engineer | johns hopkins university applied physics laboratory | United States | 2026-12-02 02:13 UTC | relocation | [Apply](https://jaabz.com/jobs/317963-classified-senior-cybersecurity-systems-engineer) |
+| FPGA-SoC Design Engineer | theon group | SOUTH AFRICA | 2026-12-02 02:12 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317964-fpga-soc-engineer-a-isr-systems) |
+| AI Agent Engineer | Puffy | UNITED ARAB EMIRATES | 2026-12-02 02:09 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317965-ai-agent-engineer-internal-workflows) |
+| Systems Development Engineer | Amazon Web Services (AWS) | AUSTRALIA | 2026-12-02 02:08 UTC | relocation | [Apply](https://jaabz.com/jobs/317958-systems-development-engineer) |
+| NPI Engineer | wayve | JAPAN | 2026-12-02 02:05 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317966-npi-engineer) |
+| Systems Administrator | Beca | NEW ZEALAND | 2026-12-02 02:03 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317967-systems-administrator-a-defence-and-national-security) |
+| Supervising Electrical Designer | Bechtel Corporation | United States | 2026-12-02 01:02 UTC | relocation | [Apply](https://jaabz.com/jobs/317876-supervising-electrical-designer) |
+| Sr. Principal Test Engineer Lead – Test Automation | northrop grumman | United States | 2026-12-02 00:56 UTC | relocation | [Apply](https://jaabz.com/jobs/317929-lead-automation-test-engineer-level-4) |
+| MGSE Technical Lead - MK2 Lunar Lander Test | Blue Origin | United States | 2026-12-02 00:51 UTC | relocation | [Apply](https://jaabz.com/jobs/317882-mgse-test-tooling-principal-engineer-lunar-permanence) |
+| General Manager, Custodial Platform | savvy | United States | 2026-12-02 00:50 UTC | relocation | [Apply](https://jaabz.com/jobs/317883-product-director-brokerage) |
+| General Manager | CoVar | United States | 2026-12-02 00:44 UTC | remote, relocation | [Apply](https://jaabz.com/jobs/317892-general-manager-ai-test-evaluation-products) |
+| AI Software Engineer, Perception | Agility Robotics | United States | 2026-12-02 00:43 UTC | relocation | [Apply](https://jaabz.com/jobs/317893-software-engineer-ai-perception) |
+| Product Director – Europa AI Accelerator Product Line | Axelera AI | BELGIUM | 2026-12-02 00:13 UTC | relocation | [Apply](https://jaabz.com/jobs/317897-product-managerdirector-ai-inference-accelerators) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
