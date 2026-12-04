@@ -41,25 +41,25 @@ Fresh **Relocation** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Relocation jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-03 08:30** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
+_Auto-updated · UTC **2026-12-04 15:32** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Software Developer | odoo | BELGIUM | 2026-12-03 08:07 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319068-software-developer) |
-| Principal / Sr. Principal Software Engineer - DevOps | northrop grumman | United States | 2026-12-03 07:26 UTC | relocation | [Apply](https://jaabz.com/jobs/319044-principal-sr-principal-software-engineer-devops) |
-| Lead Software Engineer (Front End) | Agoda | THAILAND | 2026-12-03 07:12 UTC | relocation | [Apply](https://jaabz.com/jobs/319037-lead-software-engineer-front-end-bangkok-based-relocation-provided) |
-| Systems Administrator – Defence and National Security | Beca | NEW ZEALAND | 2026-12-03 06:42 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319009-systems-administrator-defence-and-national-security) |
-| Site Reliability Engineer (AWS & GCP) | Jobgether | CANADA | 2026-12-03 06:20 UTC | relocation | [Apply](https://jaabz.com/jobs/318891-site-reliability-engineer-aws-gcp) |
-| Engineering Operations Manager | marvel fusion | United States | 2026-12-03 06:04 UTC | relocation | [Apply](https://jaabz.com/jobs/318880-senior-engineering-operations-manager) |
-| Senior Postdoctoral Fellow – Cell Imaging, Genomics & AI | EMBL | GERMANY | 2026-12-03 05:46 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/318879-postdoc-in-ai-driven-microscopy-and-single-cell-genomics-in-the-korbel-lab) |
-| Senior Principal Low Latency Control Decoder FPGA Design Physicist | northrop grumman | United States | 2026-12-03 05:36 UTC | relocation | [Apply](https://jaabz.com/jobs/318869-senior-principal-low-latency-control-decoder-fpga-design-physicist) |
-| Senior Technical Product Manager, CI Platform | Agoda | THAILAND | 2026-12-03 05:25 UTC | relocation | [Apply](https://jaabz.com/jobs/318862-tpm-senior-technical-product-manager-ci-platform-bangkok-based-relocation-provided) |
-| Instrumentation and Controls Engineer | Jacobs | United States | 2026-12-03 05:24 UTC | relocation | [Apply](https://jaabz.com/jobs/318861-instrumentation-and-controls-engineer-44587) |
-| Data Platform Engineer | DatologyAI | United States | 2026-12-03 05:00 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/318854-software-engineer-data-infrastructure) |
-| IT Support Specialist with Spanish | infosys | CZECHIA | 2026-12-03 03:49 UTC | relocation | [Apply](https://jaabz.com/jobs/318838-technical-support-specialist-with-spanish) |
-| Electrical Engineer | armacell | United States | 2026-12-03 03:48 UTC | relocation | [Apply](https://jaabz.com/jobs/318843-electrical-engineer) |
-| Senior Graphic Designer – F&B Branding | sihamco | SAUDI ARABIA | 2026-12-03 03:47 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/318839-graphic-designer-senior-ai) |
-| Analytics Systems Admin | Epic | United States | 2026-12-03 03:44 UTC | relocation | [Apply](https://jaabz.com/jobs/318718-analytics-systems-administrator) |
+| Backend Engineer – Fraud Detection | justplay-gmbh | GERMANY | 2026-12-04 15:27 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320056-backend-engineer-all-genders) |
+| Senior Technical Engineering Manager – Autonomy Applications | Shield AI | INDIA | 2026-12-04 15:24 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320052-senior-technical-engineering-manager-autonomy-applications) |
+| Data Analytics Engineer II – Network & Data Center Business Group | 1finity | United States | 2026-12-04 14:49 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320047-data-analytics-engineer-ii) |
+| Founding Full-Stack Engineer | dex | United States | 2026-12-04 14:23 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/257203-founding-full-stack-engineer-up-to-220k) |
+| Research Engineer – AI Systems for Investing | BIT Capital | GERMANY | 2026-12-04 14:19 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320032-research-engineer-ai-systems-for-investing-mfd) |
+| Senior Data Analyst | PhonePe | INDIA | 2026-12-04 13:44 UTC | relocation | [Apply](https://jaabz.com/jobs/320017-business-analyst-4-to-6-years-merchant) |
+| Senior Product Marketing Manager – AI Voice Technology | Stealth Startup | United States | 2026-12-04 13:30 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320013-senior-product-marketing-manager) |
+| Platform Security Engineer / DevSecOps | orsun tech | BRATISLAVA METROPOLITAN AREA | 2026-12-04 13:22 UTC | relocation | [Apply](https://jaabz.com/jobs/267827-platform-security-engineer-devsecops) |
+| Localisation Assistant – English to Italian | PeopleCert | ITALY | 2026-12-04 13:13 UTC | relocation | [Apply](https://jaabz.com/jobs/320009-localisation-assistant-italian-speaking-relocation-to-athens-greece) |
+| Full-Stack Software Engineer (Peer Insights Team) - Barcelona, Spain | Gartner | SPAIN | 2026-12-04 13:01 UTC | relocation | [Apply](https://jaabz.com/jobs/319955-full-stack-software-engineer-java-nextjs-peer-insights) |
+| Engineer – Secure Time and Frequency Synchronisation (Space Sector) | GMV | SPAIN | 2026-12-04 12:54 UTC | relocation | [Apply](https://jaabz.com/jobs/319997-systems-engineer-secure-time-and-synchronisation) |
+| Cybersecurity Testing Specialist (Graduate) | GMV | SPAIN | 2026-12-04 12:52 UTC | relocation | [Apply](https://jaabz.com/jobs/319995-systems-test-engineer) |
+| Software Engineer II – Radar Systems (C++/MATLAB) | rtx | United States | 2026-12-04 12:45 UTC | relocation | [Apply](https://jaabz.com/jobs/319989-software-engineer-ii-java-python) |
+| Full-Stack Developer – AI & Digital Innovation | check24 | GERMANY | 2026-12-04 12:38 UTC | relocation | [Apply](https://jaabz.com/jobs/280506-full-stackaentwickler-mwdaa-ai-digital-innovation-explorer) |
+| Forward Deployed Engineer | stratos | — | 2026-12-04 12:26 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319972-forward-deployed-engineer) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
