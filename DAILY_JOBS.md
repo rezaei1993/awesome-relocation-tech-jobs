@@ -1,86 +1,86 @@
 # Daily Relocation Tech Jobs from Jaabz
 
-_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2026-12-04 15:32**_
+_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2026-12-05 15:59**_
 
 Browse more: [Relocation hub](https://jaabz.com/jobs/relocation)
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Backend Engineer – Fraud Detection | justplay-gmbh | GERMANY | 2026-12-04 15:27 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320056-backend-engineer-all-genders) |
-| Senior Technical Engineering Manager – Autonomy Applications | Shield AI | INDIA | 2026-12-04 15:24 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320052-senior-technical-engineering-manager-autonomy-applications) |
-| Data Analytics Engineer II – Network & Data Center Business Group | 1finity | United States | 2026-12-04 14:49 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320047-data-analytics-engineer-ii) |
-| Founding Full-Stack Engineer | dex | United States | 2026-12-04 14:23 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/257203-founding-full-stack-engineer-up-to-220k) |
-| Research Engineer – AI Systems for Investing | BIT Capital | GERMANY | 2026-12-04 14:19 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320032-research-engineer-ai-systems-for-investing-mfd) |
-| Senior Data Analyst | PhonePe | INDIA | 2026-12-04 13:44 UTC | relocation | [Apply](https://jaabz.com/jobs/320017-business-analyst-4-to-6-years-merchant) |
-| Senior Product Marketing Manager – AI Voice Technology | Stealth Startup | United States | 2026-12-04 13:30 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320013-senior-product-marketing-manager) |
-| Platform Security Engineer / DevSecOps | orsun tech | BRATISLAVA METROPOLITAN AREA | 2026-12-04 13:22 UTC | relocation | [Apply](https://jaabz.com/jobs/267827-platform-security-engineer-devsecops) |
-| Localisation Assistant – English to Italian | PeopleCert | ITALY | 2026-12-04 13:13 UTC | relocation | [Apply](https://jaabz.com/jobs/320009-localisation-assistant-italian-speaking-relocation-to-athens-greece) |
-| Full-Stack Software Engineer (Peer Insights Team) - Barcelona, Spain | Gartner | SPAIN | 2026-12-04 13:01 UTC | relocation | [Apply](https://jaabz.com/jobs/319955-full-stack-software-engineer-java-nextjs-peer-insights) |
-| Engineer – Secure Time and Frequency Synchronisation (Space Sector) | GMV | SPAIN | 2026-12-04 12:54 UTC | relocation | [Apply](https://jaabz.com/jobs/319997-systems-engineer-secure-time-and-synchronisation) |
-| Cybersecurity Testing Specialist (Graduate) | GMV | SPAIN | 2026-12-04 12:52 UTC | relocation | [Apply](https://jaabz.com/jobs/319995-systems-test-engineer) |
-| Software Engineer II – Radar Systems (C++/MATLAB) | rtx | United States | 2026-12-04 12:45 UTC | relocation | [Apply](https://jaabz.com/jobs/319989-software-engineer-ii-java-python) |
-| Full-Stack Developer – AI & Digital Innovation | check24 | GERMANY | 2026-12-04 12:38 UTC | relocation | [Apply](https://jaabz.com/jobs/280506-full-stackaentwickler-mwdaa-ai-digital-innovation-explorer) |
-| Forward Deployed Engineer | stratos | — | 2026-12-04 12:26 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319972-forward-deployed-engineer) |
-| Junior Data Engineer - Azure Databricks | Miratech | POLAND | 2026-12-04 12:15 UTC | remote, relocation | [Apply](https://jaabz.com/jobs/319954-junior-data-engineer-azure-databricks) |
-| Ria Integration & Transition Manager | Jobot | United States | 2026-12-04 10:51 UTC | relocation | [Apply](https://jaabz.com/jobs/319918-business-data-operations-wealth-management) |
-| M&A Integration & Advisor Transition Manager | Jobot | United States | 2026-12-04 10:46 UTC | relocation | [Apply](https://jaabz.com/jobs/319915-business-data-operations-wealth-management) |
-| Full-Stack Developer (Backend Focus) | check24 | GERMANY | 2026-12-04 10:45 UTC | relocation | [Apply](https://jaabz.com/jobs/280507-full-stackaentwickler-mwdaa-fokusabackend-explorer) |
-| Quantitative Researcher (HFT) | trading firm | SWITZERLAND | 2026-12-04 10:28 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319908-senior-quantitative-researcher-hft) |
-| Integration Lead | Jobot | United States | 2026-12-04 10:27 UTC | relocation | [Apply](https://jaabz.com/jobs/319909-business-data-operations-wealth-management) |
-| Data Center Network Infrastructure Engineer | JLL | United States | 2026-12-04 10:18 UTC | relocation | [Apply](https://jaabz.com/jobs/319892-network-technician-critical-environments) |
-| Art Director – Methodical Games (Halo) | methodical games | United States | 2026-12-04 10:13 UTC | relocation | [Apply](https://jaabz.com/jobs/319896-art-director-methodical-games) |
-| Senior Site Reliability Engineer – Database Optimization | Doctolib | FRANCE | 2026-12-04 10:12 UTC | relocation | [Apply](https://jaabz.com/jobs/319900-senior-site-reliability-engineer-database-xfm) |
-| Unreal Engine 5 Gameplay Programmer – Kenshi 2 | lo-fi games ltd | UNITED KINGDOM | 2026-12-04 09:49 UTC | relocation | [Apply](https://jaabz.com/jobs/319884-mid-level-gameplay-programmer-unreal-engine) |
-| Platform DevOps Engineer | Miratech | INDIA | 2026-12-04 09:49 UTC | remote, relocation | [Apply](https://jaabz.com/jobs/269420-devops-engineer) |
-| Software Developer | odoo | BELGIUM | 2026-12-04 08:55 UTC | relocation | [Apply](https://jaabz.com/jobs/319866-software-developer) |
-| GTM Associate, Customer Operations | hud | SINGAPORE | 2026-12-04 08:45 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319864-gtm-associate-customer-ops) |
-| Senior AI Infrastructure Engineer – Agent Training & Data Systems | mistral | United States | 2026-12-04 08:22 UTC | relocation | [Apply](https://jaabz.com/jobs/319859-research-engineer-code-agents-infra) |
-| Marketing Specialist / Campaign Manager | Agoda | THAILAND | 2026-12-04 07:59 UTC | relocation | [Apply](https://jaabz.com/jobs/319849-specialistsenior-specialist-b2b-digital-marketing-bangkok-based-relocation-provided) |
-| Data Engineer, Data Analyst & IT Consultant – Tokyo, Japan | Superstars | JAPAN | 2026-12-04 07:55 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319848-d-weare-hiring-data-engineers-data-analysts-it-consultants-d-ayen5maayen17m-d-tokyo-japan-hybridremote-d-visa-sponsorship-relocation-support-available) |
-| AI Engineer / LLM Engineer / Data Scientist | Superstars | JAPAN | 2026-12-04 07:54 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319847-weare-hiring-ai-engineers-llm-engineers-data-scientists-d-ayen6maayen12m-yearly-d-tokyo-japan-hybrid-d-visa-sponsorship-relocation-support-available) |
-| Product Manager – Ads Marketplace (Tokyo) | smartnews | JAPAN | 2026-12-04 07:50 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319844-product-manager-ads) |
-| Instrumentation and Controls Engineer | Jacobs | United States | 2026-12-04 07:49 UTC | relocation | [Apply](https://jaabz.com/jobs/318861-instrumentation-and-controls-engineer-44587) |
-| Principal / Sr. Principal Software Integration & Cloud Infrastructure Engineer | northrop grumman | United States | 2026-12-04 07:42 UTC | relocation | [Apply](https://jaabz.com/jobs/319842-software-integration-cloud-infrastructure-engineer) |
-| Senior Network Engineer | wayve | UNITED KINGDOM | 2026-12-04 07:01 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319820-senior-network-engineer) |
-| Workday Security Analyst | bp | — | 2026-12-04 06:13 UTC | relocation | [Apply](https://jaabz.com/jobs/319795-workday-security-analyst) |
-| Analog/PMIC Engineer - Personal Electronics Solutions | analogdevices | ITALY | 2026-12-04 06:12 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319799-engineer-analog-design-engineering) |
-| Influencer Marketing Manager | Preply | SPAIN | 2026-12-04 06:09 UTC | relocation | [Apply](https://jaabz.com/jobs/319797-influencer-marketing-manager) |
-| Chief Technology Officer (CTO) | Satispay | ITALY | 2026-12-04 06:08 UTC | relocation | [Apply](https://jaabz.com/jobs/319798-chief-technology-officer-cto) |
-| Site Reliability Engineer | clarity (formerly hiive) | CANADA | 2026-12-04 05:43 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319787-site-reliability-engineer) |
-| Marketing Manager (Performance Marketing) | lounge by zalando | GERMANY | 2026-12-04 05:35 UTC | relocation | [Apply](https://jaabz.com/jobs/319781-marketing-manager-lounge-by-zalando-all-genders) |
-| Principal Data Scientist | northrop grumman | United States | 2026-12-04 05:30 UTC | relocation | [Apply](https://jaabz.com/jobs/319777-principal-data-scientist-machine-learning) |
-| Senior Mission Integration and Growth Lead (Operational Analysis, Modeling & Simulation, and Capture Strategy) | poseidon aerospace | United States | 2026-12-04 05:25 UTC | relocation | [Apply](https://jaabz.com/jobs/275888-director-of-mission-integration-growth) |
-| Linux Systems Engineer | pacific northwest national laboratory | United States | 2026-12-04 05:22 UTC | relocation | [Apply](https://jaabz.com/jobs/319769-linux-systems-administrator) |
-| Network Engineer Senior | general dynamics information technology | KYRGYZSTAN | 2026-12-04 05:17 UTC | relocation | [Apply](https://jaabz.com/jobs/319767-network-engineer-principal) |
-| IT Specialist | mistral | FRANCE | 2026-12-04 05:13 UTC | relocation | [Apply](https://jaabz.com/jobs/319766-it-specialist-paris) |
-| AI Engineer | EMBL | GERMANY | 2026-12-04 05:09 UTC | relocation | [Apply](https://jaabz.com/jobs/319762-ai-engineer) |
-| Cloud Security & Infrastructure Engineer | cogent labs | JAPAN | 2026-12-04 05:01 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319759-cloud-security-infrastructure-engineer) |
-| Lead Robotics Engineer, Autonomous Deployment | samson rose | United States | 2026-12-04 02:50 UTC | relocation | [Apply](https://jaabz.com/jobs/319723-lead-subsea-systems-engineer) |
-| Software Engineer, Backend | shepherd | United States | 2026-12-04 02:38 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319720-full-stack-software-engineer-on-site-nyc-ny-and-sf-ca-190k-400k) |
-| Founding HR Operations Manager - APAC | mistral | SINGAPORE | 2026-12-04 01:23 UTC | relocation | [Apply](https://jaabz.com/jobs/319685-hr-people-ops-apac) |
-| HR Operations Manager - APAC | mistral | SINGAPORE | 2026-12-04 01:22 UTC | relocation | [Apply](https://jaabz.com/jobs/319686-hr-people-ops-apac) |
-| Science & Research Talent Acquisition Specialist | mistral ai | FRANCE | 2026-12-04 01:21 UTC | relocation | [Apply](https://jaabz.com/jobs/319689-talent-acquisition-science-emea) |
-| Senior HR People Ops (EMEA Expansion) - UK Employment Law Specialist | mistral ai | UNITED KINGDOM | 2026-12-04 01:14 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319683-hr-people-ops-emea) |
-| Platform Engineer | mistral | FRANCE | 2026-12-04 00:57 UTC | relocation | [Apply](https://jaabz.com/jobs/319627-research-platform-engineer) |
-| Field Technician | Spok | United States | 2026-12-04 00:12 UTC | relocation | [Apply](https://jaabz.com/jobs/319622-field-technician-wireless-services-milwaukee-wisconsin-remote-26-30) |
-| Creative Director | hattan | UNITED ARAB EMIRATES | 2026-12-04 00:11 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319623-creative-lead) |
-| Lead Software Engineer (IC5) | Agoda | THAILAND | 2026-12-03 23:56 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319592-backend-lead-software-engineer-l5-a-bangkok-relocation-provided) |
-| Machine Learning Engineer | nubank | COLOMBIA | 2026-12-03 22:43 UTC | relocation | [Apply](https://jaabz.com/jobs/319560-senior-machine-learning-engineer) |
-| Senior Network Engineer | wayve | UNITED KINGDOM | 2026-12-03 22:35 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319557-senior-network-engineer) |
-| Network Engineer | advanced ip limited | UNITED KINGDOM | 2026-12-03 22:25 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319556-network-engineer) |
-| Head of People | metr | United States | 2026-12-03 22:15 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319554-head-of-people) |
-| Senior Staff Data Scientist | Agility Robotics | United States | 2026-12-03 21:54 UTC | relocation | [Apply](https://jaabz.com/jobs/319536-senior-staff-data-scientist-robotics) |
-| Marketing Specialist / Campaign Manager | Agoda | THAILAND | 2026-12-03 21:51 UTC | relocation | [Apply](https://jaabz.com/jobs/319541-specialistsenior-specialist-b2b-digital-marketing-bangkok-based-relocation-provided) |
-| Marketing Specialist / Campaign Manager | Agoda | THAILAND | 2026-12-03 21:49 UTC | relocation | [Apply](https://jaabz.com/jobs/319542-digital-campaign-specialist-bangkok-based-relocation-provided) |
-| Portfolio & Product Operations Senior Analyst | n26 | GERMANY | 2026-12-03 21:47 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319540-portfolio-product-operations-senior-analyst) |
-| Engineering Manager | perk | — | 2026-12-03 21:33 UTC | relocation | [Apply](https://jaabz.com/jobs/319481-engineering-manager-boston) |
-| Senior Technical Support Engineer | mistral.ai | — | 2026-12-03 20:52 UTC | relocation | [Apply](https://jaabz.com/jobs/319474-senior-technical-support-engineer-mistral-hosted) |
-| Associate Director, Head of People Services & Help Desk | Agoda | THAILAND | 2026-12-03 20:01 UTC | relocation | [Apply](https://jaabz.com/jobs/319465-associate-director-global-hr-operations-bangkok-based-relocation-provided) |
-| Security-Cleared Defence & International Programme Specialist (NATO/EU/UK/US) | Spektrum | BELGIUM | 2026-12-03 19:27 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/292691-calling-all-security-cleared-professionals) |
-| Senior Data Analytics Engineer | HelloFresh | POLAND | 2026-12-03 19:19 UTC | relocation | [Apply](https://jaabz.com/jobs/319441-senior-analytics-engineer) |
-| Portfolio & Product Operations Senior Analyst | n26 | SPAIN | 2026-12-03 19:18 UTC | relocation | [Apply](https://jaabz.com/jobs/319442-portfolio-product-operations-senior-analyst) |
-| Senior Data Engineer | Hack The Box | EUROPEAN ECONOMIC AREA | 2026-12-03 19:17 UTC | relocation | [Apply](https://jaabz.com/jobs/319443-senior-data-engineer) |
-| Machine Learning Engineer – Intelligent Transportation System | GMV | SPAIN | 2026-12-03 19:07 UTC | relocation | [Apply](https://jaabz.com/jobs/319438-machine-learning-engineer) |
+| Systems Engineer, Weapon Integration | Helsing | GERMANY | 2026-12-05 15:01 UTC | relocation | [Apply](https://jaabz.com/jobs/320783-systems-engineer-weapon-integration) |
+| Strategic Partner Lead, SAP (Germany) | mistral | GERMANY | 2026-12-05 14:42 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320773-strategic-partner-lead-sap) |
+| Director of AI Security | careerjet | UNITED KINGDOM | 2026-12-05 13:43 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320757-director-of-ai-security) |
+| Director, AI Engineering | GE Vernova | INDIA | 2026-12-05 13:14 UTC | relocation | [Apply](https://jaabz.com/jobs/320748-director-ai-engineering) |
+| Product Owner - Real Estate Technology | Huspy | UNITED KINGDOM | 2026-12-05 12:23 UTC | relocation | [Apply](https://jaabz.com/jobs/224429-product-owner) |
+| Principal / Sr. Principal Cloud Engineer | northrop grumman | United States | 2026-12-05 12:19 UTC | relocation | [Apply](https://jaabz.com/jobs/320731-principal-sr-principal-cloud-devsecops-engineer-a-azureaws-tssci) |
+| Combustion Engineer | The Exploration Company | FRANCE | 2026-12-05 12:16 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320729-combustion-engineer) |
+| Thermo-mechanical Engineer, Propulsion Systems | The Exploration Company | FRANCE | 2026-12-05 12:15 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320730-combustion-devices-thermo-mechanical-engineer) |
+| Localisation Assistant | PeopleCert | ITALY | 2026-12-05 12:14 UTC | relocation | [Apply](https://jaabz.com/jobs/320725-localisation-assistant-italian-speaking-relocation-to-athens-greece) |
+| Sr Principal DevOps Engineer | northrop grumman | United States | 2026-12-05 12:13 UTC | relocation | [Apply](https://jaabz.com/jobs/320726-sr-principal-engineer-devops) |
+| Data Scientist | Empresa Confidencial | United States | 2026-12-05 11:49 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320716-data-scientist-relocate-us) |
+| Senior / Staff Product Engineer (Tech Agnostic) - AI Start-up in London | Owen Thomas | UNITED KINGDOM | 2026-12-05 11:48 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320717-senior-staff-product-engineers-tech-agnostic-production-agentic-ai-european-relocation-to-london-aps100k-aps200k-equity-aps15k-relocation-package-family-visa-sponsorship) |
+| x9 Product Engineers / Mid / Senior / Lead / Tech Agnostic - Go, Python, JVM, TS, Rust, Kotlin / Production Agentic AI / London Hybrid (3 Days) / Â£80-140k + Equity / Visa + Relocate | owen thomas / b corp™ | UNITED KINGDOM | 2026-12-05 11:47 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319088-x9-product-engineers-mid-senior-lead-tech-agnostic-go-python-jvm-ts-rust-kotlin-production-agentic-ai-london-hybrid-3-days-aps80-140k-equity-visa-relocate) |
+| Senior Product Engineer (Python/Go) | owen thomas / b corp™ | UNITED KINGDOM | 2026-12-05 11:47 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/311220-senior-product-engineer-python-go-ts-production-agentic-ai-b2c-start-up-series-a-aps100k-aps250k-equity-london-5-days-visa-sponsorship-relocation) |
+| WordPress Developer | extramus | ITALY | 2026-12-05 11:41 UTC | relocation | [Apply](https://jaabz.com/jobs/320709-google-analytics) |
+| Cloud Engineer | The Exploration Company | FRANCE | 2026-12-05 11:39 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320711-cloud-engineer) |
+| MAIT Mechanical Technician | The Exploration Company | GERMANY | 2026-12-05 11:33 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320707-ait-mechanical-technician) |
+| AI Engineer, Agentic Systems | Manychat | NETHERLANDS | 2026-12-05 10:46 UTC | relocation | [Apply](https://jaabz.com/jobs/320698-ai-engineer) |
+| Quality Manager (OCTG Manufacturing) – API 5CT Compliance & Process Improvement | Jobot | United States | 2026-12-05 09:48 UTC | relocation | [Apply](https://jaabz.com/jobs/283998-quality-manager-a-octg-ndt-api-5ct) |
+| AI Engineer, Genomics and Foundation Models | Harnham | United States | 2026-12-05 09:35 UTC | relocation | [Apply](https://jaabz.com/jobs/320682-ai-engineer-foundation-models) |
+| Senior Agents Platform Engineer | Doctolib | FRANCE | 2026-12-05 09:27 UTC | relocation | [Apply](https://jaabz.com/jobs/320678-senior-agents-platform-engineer-xfm) |
+| Senior Full-Stack Software Engineer | digivance solutions | United States | 2026-12-05 09:01 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320674-senior-software-engineer) |
+| Sr Principal DevOps Engineer | northrop grumman | United States | 2026-12-05 07:20 UTC | relocation | [Apply](https://jaabz.com/jobs/320649-sr-principal-devops-engineer-morrisville-tsci) |
+| Space Vehicle Systems Engineering and Integration Lead | The Exploration Company | United States | 2026-12-05 07:07 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320634-space-vehicle-systems-engineering-integration-lead-nyx) |
+| Senior Embedded Systems Software Engineer (Seaglider) | regent | United States | 2026-12-05 06:53 UTC | relocation | [Apply](https://jaabz.com/jobs/320627-senior-embedded-systems-software-engineer) |
+| Principal Software Integration & Cloud Infrastructure Engineer | northrop grumman | United States | 2026-12-05 05:02 UTC | relocation | [Apply](https://jaabz.com/jobs/320601-software-integration-cloud-infrastructure-engineer) |
+| Product Experience Designer | The Aerospace Corporation | United States | 2026-12-05 04:56 UTC | relocation | [Apply](https://jaabz.com/jobs/320600-product-experience-designer) |
+| Senior L2/L3 Field IT Support Specialist | Bright Vision Technologies | United States | 2026-12-05 04:55 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320595-senior-l2l3-field-it-support-specialist) |
+| Space Vehicle Systems Engineering and Integration (SE&I) Lead | The Exploration Company | United States | 2026-12-05 04:50 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320596-space-vehicle-systems-engineering-integration-lead-nyx) |
+| Senior Customer Support Engineer (B2B Forex Brokerage) - Limassol, Cyprus | Spotware Systems | CYPRUS | 2026-12-05 04:48 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/267576-mt4mt5-customer-support-engineer) |
+| Senior Full Stack QA Engineer | Spotware Systems | CYPRUS | 2026-12-05 04:44 UTC | remote, visa, relocation | [Apply](https://jaabz.com/jobs/283477-full-stack-qa-engineer-java-tcp-socket-based-integrations) |
+| Senior DevOps Engineer | Spotware Systems | CYPRUS | 2026-12-05 04:37 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320591-senior-devops-engineer) |
+| Systems Engineer – UAS Ground Control Stations | tektora | UNITED ARAB EMIRATES | 2026-12-05 02:46 UTC | relocation | [Apply](https://jaabz.com/jobs/320572-systems-engineer-uas-ground-control-stations) |
+| Staff Backend Developer (Distributed Systems & Architecture) | adjoe | GERMANY | 2026-12-05 02:08 UTC | relocation | [Apply](https://jaabz.com/jobs/291576-staff-go-backend-developer-fmd) |
+| ML Platform Engineer | mistral | United States | 2026-12-05 01:14 UTC | relocation | [Apply](https://jaabz.com/jobs/320531-research-engineer-ml-platform) |
+| Director of Product Management - Physical AI (Robotics, Automotive, Industrial Compute) | Arm | United States | 2026-12-05 01:09 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320513-director-product-management-physical-ai) |
+| Digital Marketing Campaign Analyst | Cognizant | PORTUGAL | 2026-12-05 01:05 UTC | relocation | [Apply](https://jaabz.com/jobs/320517-italian-digital-marketing-campaign-analyst-paid-media-video-streaming) |
+| Industrial Engineer â Factory Planning & Analytics | PROLIM Corporation | United States | 2026-12-05 01:04 UTC | relocation | [Apply](https://jaabz.com/jobs/320522-industrial-engineer-a-factory-planning-analytics) |
+| Brand Manager (Nail & Nail-Care Innovation) – E-Commerce & Consumer Insights | kiss beauty group | United States | 2026-12-05 00:56 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320527-brand-manager) |
+| Sr Controls Engineer | Blue Origin | United States | 2026-12-05 00:45 UTC | relocation | [Apply](https://jaabz.com/jobs/320503-sr-controls-engineer) |
+| Senior Support Engineer | Goodwin Recruiting | United States | 2026-12-05 00:36 UTC | relocation | [Apply](https://jaabz.com/jobs/320500-senior-support-engineer-relocation-to-wisconsin-jn-122026-184388) |
+| Staff Motion Designer – Growth Creative | Ramp | United States | 2026-12-05 00:27 UTC | relocation | [Apply](https://jaabz.com/jobs/320495-staff-motion-designer-growth) |
+| NOC Support Technician – SATCOM (Kapolei, HI) | Calian Group | United States | 2026-12-05 00:23 UTC | relocation | [Apply](https://jaabz.com/jobs/320492-noc-support-technician) |
+| NOC Support Technician – SATCOM | calian | United States | 2026-12-05 00:22 UTC | relocation | [Apply](https://jaabz.com/jobs/320493-noc-support-technician) |
+| Team Lead, QPU Manufacturing & Assembly | nord quantique | CANADA | 2026-12-05 00:18 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320490-team-lead-qpu-manufacturing-assembly) |
+| Finance Operations Associate (Early-Career) | hud | United States | 2026-12-04 22:48 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320440-finance-operations-associate) |
+| AI Software Engineering Tools Lead – SDLC Agent Development | rtx | United States | 2026-12-04 22:19 UTC | relocation | [Apply](https://jaabz.com/jobs/320289-principal-aiml-software-developer-onsite) |
+| Senior Compliance & Security Officer (SOC 2/HIPAA/ISO 27001) | mission.dev | SAN FRANCISCO BAY AREA | 2026-12-04 22:15 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/291239-senior-compliance-manager) |
+| Software Developer – AI & Middleware Solutions | rtx | United States | 2026-12-04 22:02 UTC | relocation | [Apply](https://jaabz.com/jobs/320304-full-stack-ai-software-engineer) |
+| IT Digital Product Manager –Supply Chain Accounting | Sherwin-Williams | United States | 2026-12-04 22:01 UTC | relocation | [Apply](https://jaabz.com/jobs/320305-it-digital-product-manager-supply-chain-accounting) |
+| Systems Engineer Test – Northrop Grumman Mission Systems | northrop grumman | United States | 2026-12-04 21:58 UTC | relocation | [Apply](https://jaabz.com/jobs/320308-principalsr-principal-systems-test-engineer) |
+| Senior Software Engineer – Networking, Cyber & Electronic Warfare | bbn (rtx) | United States | 2026-12-04 21:57 UTC | relocation | [Apply](https://jaabz.com/jobs/320309-senior-software-engineer-platform-engineering) |
+| Senior Product Manager (AI Labs) - Bangkok-Based with Relocation | Agoda | INDONESIA | 2026-12-04 21:48 UTC | relocation | [Apply](https://jaabz.com/jobs/320408-product-spm-senior-product-manager-ai-native-builder-bangkok-based) |
+| Senior Product Manager, AI Labs | Agoda | PHILIPPINES | 2026-12-04 21:47 UTC | relocation | [Apply](https://jaabz.com/jobs/320407-product-spm-senior-product-manager-ai-native-builder-bangkok-based) |
+| Construction Project Manager – Disaster Recovery (California) | ICF | — | 2026-12-04 21:45 UTC | relocation | [Apply](https://jaabz.com/jobs/320311-construction-project-manager-disaster-recovery-california) |
+| Infrastructure Engineer | Epic | United States | 2026-12-04 21:40 UTC | relocation | [Apply](https://jaabz.com/jobs/315123-infrastructure-engineer) |
+| Team Lead, System Characterization & Test | nord quantique | CANADA | 2026-12-04 21:29 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320380-team-lead-system-characterization-test) |
+| IT Systems Administrator & Advanced Technical Support Engineer | GMV | SPAIN | 2026-12-04 21:22 UTC | relocation | [Apply](https://jaabz.com/jobs/320376-technical-support-specialist) |
+| Member of Technical Staff – Product Engineering | People In AI | United States | 2026-12-04 21:14 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320374-member-of-technical-staff) |
+| AI ML Engineer | Code Compass 🧭 | GERMANY | 2026-12-04 21:06 UTC | relocation | [Apply](https://jaabz.com/jobs/320366-ai-ml-engineer) |
+| Talent Acquisition Program Manager | Cummins Inc. | United States | 2026-12-04 20:53 UTC | relocation | [Apply](https://jaabz.com/jobs/320353-talent-acquisition-program-manager) |
+| Lead Controls Software Engineer | cp1367 ge grid solutions, llc | — | 2026-12-04 20:51 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320325-lead-controls-software-engineer) |
+| Senior Software Engineer - Relocation Assistance Available | Boeing | United States | 2026-12-04 19:41 UTC | relocation | [Apply](https://jaabz.com/jobs/274318-senior-software-engineer-relocation-assistance-available) |
+| WordPress Developer (Internship) | extramus.eu | ITALY | 2026-12-04 19:41 UTC | relocation | [Apply](https://jaabz.com/jobs/244229-wordpress-developer) |
+| Technical Product Manager – Deployment Platform | mistral.ai | — | 2026-12-04 19:35 UTC | relocation | [Apply](https://jaabz.com/jobs/320229-product-manager-deployment) |
+| Senior/Staff Drone Software Engineer – PX4 & Autonomy Stack | scout-ai | — | 2026-12-04 19:30 UTC | relocation | [Apply](https://jaabz.com/jobs/320241-staff-flight-software-engineer-autonomous-aircraft) |
+| Senior Distributed Systems Engineer (Inference) | pluralis research | United States | 2026-12-04 19:08 UTC | remote, visa, relocation | [Apply](https://jaabz.com/jobs/284067-research-scientist-geo-distributed-inference) |
+| Software Engineer – Backend (Inventory Domain), Fulfillment Core | Zalando | GERMANY | 2026-12-04 18:32 UTC | relocation | [Apply](https://jaabz.com/jobs/320198-software-engineer-fulfillment-core-all-genders) |
+| Embedded Software Engineer | modern agile technologies, llc | United States | 2026-12-04 18:21 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320196-embedded-software-engineer) |
+| Senior CMF Designer | above | SWEDEN | 2026-12-04 17:57 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320121-senior-cmf-designer) |
+| Senior Forward Deployed Machine Learning Engineer | mistral | LUXEMBOURG | 2026-12-04 17:55 UTC | relocation | [Apply](https://jaabz.com/jobs/320180-senior-applied-ai-engineer) |
+| Backend Software Engineer (Golang) | Exness | CYPRUS | 2026-12-04 17:44 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320173-backend-software-engineer-golang) |
+| Marketing Manager, Fashion Brand | The Global Search Company | UNITED ARAB EMIRATES | 2026-12-04 17:28 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/320164-marketing-manager) |
+| Senior Data Engineer | Wooga | GERMANY | 2026-12-04 17:26 UTC | relocation | [Apply](https://jaabz.com/jobs/320159-senior-data-engineer) |
+| AI Engineer – Manychat AI Lab | Manychat | NETHERLANDS | 2026-12-04 17:21 UTC | relocation | [Apply](https://jaabz.com/jobs/320154-ai-engineer) |
 
 ## About this file
 
