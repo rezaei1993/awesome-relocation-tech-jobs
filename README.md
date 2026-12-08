@@ -41,25 +41,11 @@ Fresh **Relocation** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Relocation jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-07 20:22** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
+_Auto-updated · UTC **2026-12-08 19:12** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Head of Growth Marketing | consultport | GERMANY | 2026-12-07 20:16 UTC | relocation | [Apply](https://jaabz.com/jobs/283188-growth-marketing-lead) |
-| Industrial Engineer – Factory Planning & Analytics | PROLIM Corporation | United States | 2026-12-07 20:10 UTC | relocation | [Apply](https://jaabz.com/jobs/321978-industrial-engineer) |
-| Product Marketing Manager – MCU Products | Compri Consulting | United States | 2026-12-07 19:46 UTC | relocation | [Apply](https://jaabz.com/jobs/321960-product-marketing-manager-mcu) |
-| Member of Technical Staff — Infrastructure | remanence | FRANCE | 2026-12-07 18:50 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/321884-member-of-technical-staff-a-training-infrastructure) |
-| AI Engineer | remanence | FRANCE | 2026-12-07 18:40 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/321887-member-of-technical-staff-a-environments-evals) |
-| AI Training & Systems Engineer | remanence | FRANCE | 2026-12-07 18:38 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/321872-member-of-technical-staff-a-post-training-rl) |
-| AI Systems Engineer | remanence | UNITED KINGDOM | 2026-12-07 18:37 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/321873-member-of-technical-staff-a-post-training-rl) |
-| Senior Android Engineer | perk | SPAIN | 2026-12-07 18:22 UTC | relocation | [Apply](https://jaabz.com/jobs/321871-senior-android-engineer) |
-| Mobile Application Developer Intern | extramus.eu | ITALY | 2026-12-07 18:14 UTC | relocation | [Apply](https://jaabz.com/jobs/243823-application-development) |
-| DevOps Engineer – AI Infrastructure Platform | remanence | FRANCE | 2026-12-07 18:14 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/321843-member-of-technical-staff-a-platform-engineering) |
-| Reconstruction-AI Engineer | careerjet | GERMANY | 2026-12-07 16:46 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/321779-reconstruction-ai-engineer) |
-| Learning & Development Analyst | sysmex europe se | GERMANY | 2026-12-07 16:25 UTC | relocation | [Apply](https://jaabz.com/jobs/321767-learning-development-analyst-fmx-15-year-fixed-term-contract-parental-leave) |
-| iOS Engineer | Ramp | United States | 2026-12-07 16:13 UTC | relocation | [Apply](https://jaabz.com/jobs/321757-software-engineer-ios) |
-| Research Engineer – Reinforcement Learning | ladders | United States | 2026-12-07 16:04 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/321752-research-engineer-scientist-reinforcement-learning) |
-| VIP Growth & Programmes Manager | Bybit | UNITED ARAB EMIRATES | 2026-12-07 15:27 UTC | relocation | [Apply](https://jaabz.com/jobs/321744-growth-strategy-expert) |
+| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
