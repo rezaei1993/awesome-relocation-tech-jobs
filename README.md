@@ -41,25 +41,11 @@ Fresh **Relocation** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Relocation jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-09 21:54** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
+_Auto-updated · UTC **2026-12-10 23:40** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Senior Systems Test Manager (Ground Systems Test & Evaluation) | Electra.aero | United States | 2026-12-09 21:41 UTC | relocation | [Apply](https://jaabz.com/jobs/323903-senior-systems-test-manager) |
-| Marketing Manager – Brand & Campaign Development (Restaurant Launch) | seashell restaurant food llc | United States | 2026-12-09 21:34 UTC | relocation | [Apply](https://jaabz.com/jobs/323901-marketing-manager-the-sea-shell-kauai-hawaii) |
-| Reliability Engineer (Mechanical) - Mining Operations | mmg limited | AUSTRALIA | 2026-12-09 21:23 UTC | relocation | [Apply](https://jaabz.com/jobs/323900-engineer-reliability) |
-| Flight Software Engineer (Spacecraft Systems) - VLEO Satellites | neworbit | UNITED KINGDOM | 2026-12-09 21:13 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/323878-flight-software-engineer) |
-| AWS Data Engineer (Python) - DevOps Focus | VBeyond Corporation | United States | 2026-12-09 21:11 UTC | relocation | [Apply](https://jaabz.com/jobs/323883-aws-data-engineer) |
-| Infrastructure Engineer | Epic | United States | 2026-12-09 21:08 UTC | relocation | [Apply](https://jaabz.com/jobs/315123-infrastructure-engineer) |
-| Secure Embedded Software Engineer (Rust) - Aerospace & Defense Systems | quest defense systems & solutions | United States | 2026-12-09 21:07 UTC | relocation | [Apply](https://jaabz.com/jobs/323886-secure-embedded-software-engineer) |
-| Senior Full Stack Developer (React, Java, AWS) - Hybrid | isoft | United States | 2026-12-09 21:06 UTC | relocation | [Apply](https://jaabz.com/jobs/323885-fullstack-with-react) |
-| WordPress Developer (Internship) | extramus.eu | ITALY | 2026-12-09 21:02 UTC | relocation | [Apply](https://jaabz.com/jobs/244229-wordpress-developer) |
-| HR Operations Specialist (Poland) | gr8_tech | POLAND | 2026-12-09 19:51 UTC | relocation | [Apply](https://jaabz.com/jobs/323848-senior-hr-operations-specialist) |
-| Entry to Mid-Level Mobile App Developer (iOS/Android) | remote hunter | United States | 2026-12-09 19:49 UTC | relocation | [Apply](https://jaabz.com/jobs/323845-entry-to-mid-level-mobile-app-developer) |
-| Founding Full-Stack Engineer | dex | United States | 2026-12-09 19:44 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/257203-founding-full-stack-engineer-up-to-220k) |
-| Senior AI/ML Engineer (New York City) | garden street staffing | United States | 2026-12-09 19:22 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/323811-staff-ai-engineering-role) |
-| Network & Mobility Analyst | Electra.aero | United States | 2026-12-09 19:21 UTC | relocation | [Apply](https://jaabz.com/jobs/323813-network-and-mobility-analyst) |
-| Security Infrastructure Software Engineer – C / Python | European Tech Recruit | IRELAND | 2026-12-09 19:15 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/323799-security-infrastructure-software-engineer-c-python) |
+| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
