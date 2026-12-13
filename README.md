@@ -41,25 +41,25 @@ Fresh **Relocation** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Relocation jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-12 22:50** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
+_Auto-updated · UTC **2026-12-13 22:26** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Engineering Manager (Full-Time, Hybrid/Remote) | switchboard | United States | 2026-12-12 22:46 UTC | relocation | [Apply](https://jaabz.com/jobs/326116-engineering-manager) |
-| Senior Software Engineer - Global Search & Geocoding (C++/Rust) | Esri | United States | 2026-12-12 22:44 UTC | relocation | [Apply](https://jaabz.com/jobs/326118-principal-c-software-development-engineer-arcgis-geocoding-algorithms) |
-| Full-Stack AI Engineer (Cyber Security SaaS) - London | totaljobs | UNITED KINGDOM | 2026-12-12 22:28 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326114-full-stack-ai-engineer) |
-| Security Engineering Lead (Cloud, GPU, and Infrastructure) | Prime Intellect | United States | 2026-12-12 21:24 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326090-member-of-technical-staff-security-eng) |
-| Software Developer (Healthcare Technology) - Madison, WI | Epic | United States | 2026-12-12 21:23 UTC | relocation | [Apply](https://jaabz.com/jobs/326085-software-engineer) |
-| Windows Server Engineer (Infrastructure/Identity) - Madison, WI | Epic | United States | 2026-12-12 21:22 UTC | relocation | [Apply](https://jaabz.com/jobs/326087-windows-server-engineer) |
-| Windows Server Engineer (Infrastructure/Identity) - Madison, WI | Epic | United States | 2026-12-12 21:20 UTC | relocation | [Apply](https://jaabz.com/jobs/326086-windows-server-engineer) |
-| Machine Learning Engineer (AI/ML for Healthcare) - Madison, WI | Epic | United States | 2026-12-12 21:16 UTC | relocation | [Apply](https://jaabz.com/jobs/326081-software-developer-machine-learning-research) |
-| Product Manager - Data Science & AI Agents (NEXUS Platform) | fundamental | EUROPEAN UNION | 2026-12-12 20:53 UTC | relocation | [Apply](https://jaabz.com/jobs/326066-product-manager-data-science) |
-| Graduate Software Applications Engineer (Embedded Systems & Architecture) | Arm | SINGAPORE | 2026-12-12 20:18 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326046-graduate-software-applications-engineer) |
-| Event Marketing Manager (Integrated Programs) | fal | United States | 2026-12-12 20:01 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326044-event-marketing-conferences-integrated-programs) |
-| Software Developer | Epic | United States | 2026-12-12 19:58 UTC | relocation | [Apply](https://jaabz.com/jobs/311137-entry-level-software-developer) |
-| Windows Server Engineer (Infrastructure/Identity) - Madison, WI | Epic | United States | 2026-12-12 19:49 UTC | relocation | [Apply](https://jaabz.com/jobs/326035-windows-server-engineer) |
-| Windows Server Engineer (Infrastructure/Identity) - Madison, WI | Epic | United States | 2026-12-12 19:47 UTC | relocation | [Apply](https://jaabz.com/jobs/326034-windows-server-engineer) |
-| Staff Engineer, Advanced Development (Power Conversion & Generation Controls) | Rehlko | United States | 2026-12-12 19:45 UTC | relocation | [Apply](https://jaabz.com/jobs/326030-staff-engineer-advanced-development-relocation-sign-on-bonus) |
+| Windows Server Engineer (Infrastructure/Identity) - Madison, WI | Epic | United States | 2026-12-13 22:12 UTC | relocation | [Apply](https://jaabz.com/jobs/326590-windows-server-engineer) |
+| Windows Server Engineer (Infrastructure/Identity) - Madison, WI | Epic | United States | 2026-12-13 22:06 UTC | relocation | [Apply](https://jaabz.com/jobs/326585-windows-server-engineer) |
+| Instrumentation and Controls Engineering Manager (Santa Clara, CA) | Jacobs | United States | 2026-12-13 22:03 UTC | relocation | [Apply](https://jaabz.com/jobs/326584-instrumentation-and-controls-engineering-manager-46603) |
+| Windows Server Engineer (Infrastructure/Identity) - Madison, WI | Epic | United States | 2026-12-13 22:02 UTC | relocation | [Apply](https://jaabz.com/jobs/326583-windows-server-engineer) |
+| Senior Project Manager - Avionics, GNC & Flight Software (Spacecraft Development) | the-exploration-company | GERMANY | 2026-12-13 21:24 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326565-senior-project-manager-avionics-gnc-flight-software) |
+| Senior Software Engineer - Voice AI Systems (Distributed Systems & AI) | clera | GERMANY | 2026-12-13 21:11 UTC | relocation | [Apply](https://jaabz.com/jobs/326559-software-engineer-voice-ai-backend) |
+| Applied Research Scientist – Regulated AI Systems (Post-Training & Agents) | Prime Intellect | United States | 2026-12-13 20:30 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326546-applied-researcher-sovereign-ai) |
+| Windows Server Engineer (Infrastructure/Identity) - Madison, WI | Epic | United States | 2026-12-13 20:20 UTC | relocation | [Apply](https://jaabz.com/jobs/326543-windows-server-engineer) |
+| Information Security Senior Manager (ISO 27001) | rowan digital infrastructure | United States | 2026-12-13 20:15 UTC | relocation | [Apply](https://jaabz.com/jobs/326542-information-security-senior-manager) |
+| Windows Server Engineer (Infrastructure/Identity) - Madison, WI | Epic | United States | 2026-12-13 19:26 UTC | relocation | [Apply](https://jaabz.com/jobs/326526-windows-server-engineer) |
+| Windows Server Engineer | Epic | United States | 2026-12-13 19:11 UTC | relocation | [Apply](https://jaabz.com/jobs/326521-windows-server-engineer) |
+| Windows Server Engineer | Epic | United States | 2026-12-13 18:57 UTC | relocation | [Apply](https://jaabz.com/jobs/326516-windows-server-engineer) |
+| Junior Java Backend Engineer (Full-Time Contract) - Picnic Tech Academy | Picnic Technologies | NETHERLANDS | 2026-12-13 18:48 UTC | relocation | [Apply](https://jaabz.com/jobs/326513-tech-academy-java-graduate-program) |
+| Applied Research Scientist - Quantitative Finance & Agentic RL (Remote/Flexible) | Prime Intellect | United States | 2026-12-13 18:44 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326506-applied-researcher-quantitative-finance) |
+| Applied Research Scientist – Robotics & Embodied AI (RL, Simulation, Agent Systems) | Prime Intellect | United States | 2026-12-13 18:43 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326507-applied-researcher-robotics) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
