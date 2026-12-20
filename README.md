@@ -41,25 +41,11 @@ Fresh **Relocation** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Relocation jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-19 12:52** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
+_Auto-updated · UTC **2026-12-20 12:57** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Senior Java Developer (Backend Systems & Microservices) | all it solutions llc | United States | 2026-12-19 12:41 UTC | relocation | [Apply](https://jaabz.com/jobs/331049-java-developer) |
-| Research Engineer - Reinforcement Learning | anthropic | United States | 2026-12-19 12:38 UTC | remote, visa, relocation | [Apply](https://jaabz.com/jobs/148326-research-engineer-machine-learning-reinforcement-learning) |
-| IT Engineer (First Hire) | halluminate | United States | 2026-12-19 09:53 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/330987-member-of-technical-staff-it-engineer) |
-| Graduate Software Development Program (Entry Level) | flowtraders | — | 2026-12-19 08:38 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/330952-engineering-manager-otc-trading) |
-| Engineering Manager - Code Security | sonar | SWITZERLAND | 2026-12-19 08:29 UTC | relocation | [Apply](https://jaabz.com/jobs/330948-engineering-manager-code-security) |
-| AI/ML Engineer | INSPYR Solutions | United States | 2026-12-19 08:00 UTC | relocation | [Apply](https://jaabz.com/jobs/330941-aiml-engineer) |
-| Principal Computer Systems Analyst - Windows | northrop grumman | United States | 2026-12-19 07:40 UTC | relocation | [Apply](https://jaabz.com/jobs/330931-principal-computer-systems-analyst-windows) |
-| Senior Principal Computer Systems Analyst (Windows/Linux) - Classified Solutions | northrop grumman | United States | 2026-12-19 07:26 UTC | relocation | [Apply](https://jaabz.com/jobs/330922-sr-principal-computer-systems-analyst-windowslinux) |
-| IT Support Specialist | CHAOS Industries | United States | 2026-12-19 07:24 UTC | relocation | [Apply](https://jaabz.com/jobs/233216-it-support-specialist) |
-| Senior Data Engineer (Python, Airflow & PostgreSQL) - Chennai | fortune 500 company (client of boostimize) | INDIA | 2026-12-19 07:20 UTC | relocation | [Apply](https://jaabz.com/jobs/330917-senior-data-engineer-python-airflow-postgresql) |
-| Senior MAIT Electrical and Test Engineer (Spacecraft Verification) | the-exploration-company | GERMANY | 2026-12-19 06:47 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/330901-senior-mait-electrical-and-test-engineer) |
-| MAIT Electrical and Test Engineer (Spacecraft Development) | the-exploration-company | GERMANY | 2026-12-19 06:46 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/330902-mait-electrical-and-test-engineer) |
-| AI Solution Designer (UI/UX & Digital Workflow Design) | bosch global business services | ROMANIA | 2026-12-19 06:11 UTC | relocation | [Apply](https://jaabz.com/jobs/330898-ai-solution-designer) |
-| PhD-Level Computational Biologist (Integrative Bioinformatics & Machine Learning) – INTeRCePT3.0 Project | EMBL | GERMANY | 2026-12-19 05:55 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/330896-postdoc-integrative-multi-omics-in-precision-immuno-oncology) |
-| Engineering Manager (Barcelona, Spain) | join | SPAIN | 2026-12-19 05:12 UTC | relocation | [Apply](https://jaabz.com/jobs/330875-engineering-manager) |
+| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
