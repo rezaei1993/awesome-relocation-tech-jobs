@@ -1,6 +1,6 @@
 # Daily Relocation Tech Jobs from Jaabz
 
-_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2026-12-21 16:28**_
+_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2026-12-22 14:43**_
 
 Browse more: [Relocation hub](https://jaabz.com/jobs/relocation)
 
