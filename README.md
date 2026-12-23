@@ -41,11 +41,25 @@ Fresh **Relocation** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Relocation jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-22 14:43** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
+_Auto-updated · UTC **2026-12-23 14:31** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
+| Senior Systems Engineer – Integrated Modular Avionics (IMA) at GE Aerospace | GE Aerospace | United States | 2026-12-23 13:35 UTC | relocation | [Apply](https://jaabz.com/jobs/334147-staff-engineer-ccs-switch-systems-engineering) |
+| Senior Security Engineer | ebury | SPAIN | 2026-12-23 13:11 UTC | relocation | [Apply](https://jaabz.com/jobs/334132-senior-security-engineer-product-security) |
+| Senior Data Analyst | rollic | TüRKIYE | 2026-12-23 12:56 UTC | relocation | [Apply](https://jaabz.com/jobs/334118-senior-data-analyst) |
+| Agile Team Manager – VMware Cloud (Full-time, Netherlands) | Leaseweb | NETHERLANDS | 2026-12-23 12:37 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/334100-agile-team-manager-vmware-cloud) |
+| Research Engineer – Model Training Platform (AI Lab) | intelix.ai | UNITED KINGDOM | 2026-12-23 12:33 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/334092-research-engineer-model-training-platform) |
+| Simulation Backend Engineer (Rust/C++) | Helsing | GERMANY | 2026-12-23 12:32 UTC | relocation | [Apply](https://jaabz.com/jobs/334089-simulation-backend-engineer) |
+| Quantum Compiler Engineer (Neutral-Atom Hardware) | planqc | GERMANY | 2026-12-23 12:28 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/334083-quantum-compiler-engineer-a-circuit-optimisation-qec) |
+| Electrical Ground Support Equipment (EGSE) Engineer | The Exploration Company | GERMANY | 2026-12-23 10:50 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/334017-electrical-test-systems-engineer-future-systems) |
+| Fluid Systems Development Engineer | The Exploration Company | FRANCE | 2026-12-23 10:38 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/334007-fluid-systems-development-engineer) |
+| Senior Platform Engineer (Developer Experience) | sprint and partners | United States | 2026-12-23 10:28 UTC | relocation | [Apply](https://jaabz.com/jobs/333995-iosandroid-mobile-platform-engineering-mobile-cicd-devx-global-fintech-unicorn-paid-relocation-within-us-to-chicago-hybrid-3-days-visa-230k-300k-tc-401k-health-etc) |
+| Staff Engineer | alfa ai | United States | 2026-12-23 10:27 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/333994-staff-engineer) |
+| Senior DevOps Engineer | Rebellion | UNITED KINGDOM | 2026-12-23 10:27 UTC | relocation | [Apply](https://jaabz.com/jobs/333993-senior-devops-engineer) |
+| Principal DevOps Engineer | Rebellion | UNITED KINGDOM | 2026-12-23 10:27 UTC | relocation | [Apply](https://jaabz.com/jobs/333992-principal-devops-engineer) |
+| YouTube Paid Media Lead – Gambling Vertical | soft2bet | CYPRUS | 2026-12-23 09:05 UTC | relocation | [Apply](https://jaabz.com/jobs/333972-youtube-master) |
+| SEO Specialist (Junior, Senior, or Lead) | asian future talent development | PHILIPPINES | 2026-12-23 09:02 UTC | relocation | [Apply](https://jaabz.com/jobs/333971-urgent-hiring-seo-junior-senior-lead-relocation-to-philippines) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
