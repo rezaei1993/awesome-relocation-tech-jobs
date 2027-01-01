@@ -41,25 +41,25 @@ Fresh **Relocation** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Relocation jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-31 14:59** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
+_Auto-updated · UTC **2027-01-01 15:28** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
+| Talent Acquisition Specialist – Ontario Wood Products (Thunder Bay, ON) | Domtar | CANADA | 2027-01-01 14:20 UTC | relocation | [Apply](https://jaabz.com/jobs/339210-talent-acquisition-specialist-ontario-wood-products) |
+| Integration Advisor – Wealth Management Acquisitions (Austin, TX) | Jobot | United States | 2027-01-01 10:13 UTC | relocation | [Apply](https://jaabz.com/jobs/339162-business-data-operations-wealth-management) |
+| Integration Advisor – Wealth Management Acquisitions (Austin, TX) | Jobot | United States | 2027-01-01 10:10 UTC | relocation | [Apply](https://jaabz.com/jobs/339159-business-data-operations-wealth-management) |
+| Database Administrator / PL/SQL Developer (PostgreSQL, SQL Server) - Full-time | GE Vernova | INDIA | 2027-01-01 01:31 UTC | relocation | [Apply](https://jaabz.com/jobs/339068-software-engineer-postgress-dba) |
+| Junior Cloud Engineer (Entry-Level, Full-Time, Travel Across the U.S.) | Tech Consulting | United States | 2026-12-31 22:14 UTC | relocation | [Apply](https://jaabz.com/jobs/339020-junior-cloud-engineer) |
+| Senior Go Backend Engineer | adjoe | GERMANY | 2026-12-31 20:02 UTC | relocation | [Apply](https://jaabz.com/jobs/338914-senior-go-backend-developer-fmd) |
+| Full-Stack Software Engineer | manex | GERMANY | 2026-12-31 20:01 UTC | relocation | [Apply](https://jaabz.com/jobs/338913-software-engineer-fmd) |
+| Software Developer - Production Engineering | twentyfour industries | — | 2026-12-31 19:56 UTC | relocation | [Apply](https://jaabz.com/jobs/338907-production-engineering-software-developer) |
+| Full Stack Engineer (TypeScript) – AI Product Development | trg. | UNITED KINGDOM | 2026-12-31 15:29 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338794-product-engineer) |
+| Cyber Security Incident Response Analyst (Prague, Czech Republic) | merck & co., inc. (merck sharp & dohme llc) | CZECHIA | 2026-12-31 15:28 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338790-incident-response-analyst) |
+| Senior Security Engineer (Application Security) – AI & Cloud-Native Security | Manychat | NETHERLANDS | 2026-12-31 15:28 UTC | relocation | [Apply](https://jaabz.com/jobs/338788-senior-application-security-engineer) |
 | Software Developer Training Program (Entry-Level) – Relocation Required | Dev10 | United States | 2026-12-31 14:33 UTC | relocation | [Apply](https://jaabz.com/jobs/338780-entry-level-software-developer) |
 | Product Integration Engineer (Radio Verification Engineer) - RF Test Solutions Development | Ericsson | ESTONIA | 2026-12-31 12:46 UTC | relocation | [Apply](https://jaabz.com/jobs/338767-test-product-integration-engineer) |
 | Lifecycle Marketing Lead (Email & SMS Campaigns) – Klaviyo & Knock Specialist | superpower | United States | 2026-12-31 10:50 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338755-lifecycle-lead) |
 | Social Media Ads Manager (Paid Social Specialist) – Malta | immense group | MALTA | 2026-12-31 10:50 UTC | relocation | [Apply](https://jaabz.com/jobs/338754-social-media-ads-manager) |
-| Social Media Manager (Marketing) – Malta | immense group | MALTA | 2026-12-31 10:50 UTC | relocation | [Apply](https://jaabz.com/jobs/338753-social-media-manager) |
-| Staff Product Manager, Controller Software (Mobile & Autonomous Systems) | Skydio | United States | 2026-12-31 09:59 UTC | relocation | [Apply](https://jaabz.com/jobs/338739-staff-product-manager-controller-software) |
-| UX Designer (Healthcare Software) – Madison, WI | epic systems corporation | United States | 2026-12-31 07:30 UTC | relocation | [Apply](https://jaabz.com/jobs/338730-ux-designer) |
-| Engineering Manager (AI & Backend Systems) – Da Nang, Vietnam | talentia consulting | VIETNAM | 2026-12-31 06:55 UTC | relocation | [Apply](https://jaabz.com/jobs/338725-healthtechai-saas-engineering-manager-relocation-support) |
-| Principal Embedded Software Engineer, Real-Time (C/C++/Python) – Fullerton, CA | rtx (raytheon) | United States | 2026-12-31 06:00 UTC | relocation | [Apply](https://jaabz.com/jobs/338720-principal-embedded-software-engineer-real-time-onsite) |
-| Full-Stack Engineer (Full-Time) – Scalable Capital | Scalable Capital | GERMANY | 2026-12-31 05:40 UTC | relocation | [Apply](https://jaabz.com/jobs/338710-senior-full-stack-engineer-typescript-kotlinjava-client-alliance-mfx) |
-| Embedded, Firmware, and Automotive ECU Specialists (Permanent Roles) – Japan | launchhire | JAPAN | 2026-12-31 04:54 UTC | relocation | [Apply](https://jaabz.com/jobs/338694-embedded-firmware-automotive-ecu-engineers-tokyo-yokohama-osaka-hamamatsu-japan) |
-| Manufacturing Quality Engineer (Full-Time) – Williamsburg, VA | weinert | United States | 2026-12-31 04:16 UTC | relocation | [Apply](https://jaabz.com/jobs/338681-manufacturing-quality-engineer) |
-| Platform Quality Engineer | justplay-gmbh | GERMANY | 2026-12-31 03:35 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338629-platform-quality-engineer-all-genders) |
-| Business Analyst Middle+ B2B Partner Acquisition Platform | plata | COLOMBIA | 2026-12-31 03:18 UTC | relocation | [Apply](https://jaabz.com/jobs/338619-business-analyst-middle-b2b-partner-acquisition-platform-colombia) |
-| Senior Product Manager, Delivery Operations | plata | MEXICO | 2026-12-31 03:18 UTC | relocation | [Apply](https://jaabz.com/jobs/338618-product-manager-delivery) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
