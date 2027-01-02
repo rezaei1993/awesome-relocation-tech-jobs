@@ -1,11 +1,18 @@
 # Daily Relocation Tech Jobs from Jaabz
 
-_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2027-01-01 15:28**_
+_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2027-01-02 14:11**_
 
 Browse more: [Relocation hub](https://jaabz.com/jobs/relocation)
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
+| Director of Human Resources & Organizational Development | mission-driven organization (name not specified in jd) | United States | 2027-01-02 12:02 UTC | relocation | [Apply](https://jaabz.com/jobs/339543-director-of-human-resources-organizational-development) |
+| Director of Human Resources & Organizational Development | jobot's client organization (name not specified in jd) | United States | 2027-01-02 11:48 UTC | relocation | [Apply](https://jaabz.com/jobs/339541-director-of-human-resources-organizational-development) |
+| Director of Human Resources & Organizational Development | Jobot | United States | 2027-01-02 10:29 UTC | relocation | [Apply](https://jaabz.com/jobs/339531-director-of-human-resources-organizational-development) |
+| Executive HR Director at Lower Columbia College | lower columbia college | United States | 2027-01-02 10:29 UTC | relocation | [Apply](https://jaabz.com/jobs/339530-executive-director-of-human-resources) |
+| Integration Advisor – Wealth Management Acquisitions (Austin, TX) | Jobot | United States | 2027-01-02 06:58 UTC | relocation | [Apply](https://jaabz.com/jobs/339485-business-data-operations-wealth-management) |
+| Senior PCB Design Engineer (Defense Technology) – Pacific Northwest | defense technology company (unspecified) | United States | 2027-01-01 22:43 UTC | relocation | [Apply](https://jaabz.com/jobs/339398-printed-circuit-board-design-engineer) |
+| Network Engineer (On-Site) – Healthcare Network Infrastructure | the guthrie clinic | United States | 2027-01-01 22:22 UTC | relocation | [Apply](https://jaabz.com/jobs/339395-engineer-network-it-infrastructure-full-time-on-site-binghamton) |
 | Talent Acquisition Specialist – Ontario Wood Products (Thunder Bay, ON) | Domtar | CANADA | 2027-01-01 14:20 UTC | relocation | [Apply](https://jaabz.com/jobs/339210-talent-acquisition-specialist-ontario-wood-products) |
 | Integration Advisor – Wealth Management Acquisitions (Austin, TX) | Jobot | United States | 2027-01-01 10:13 UTC | relocation | [Apply](https://jaabz.com/jobs/339162-business-data-operations-wealth-management) |
 | Integration Advisor – Wealth Management Acquisitions (Austin, TX) | Jobot | United States | 2027-01-01 10:10 UTC | relocation | [Apply](https://jaabz.com/jobs/339159-business-data-operations-wealth-management) |
@@ -74,13 +81,6 @@ Browse more: [Relocation hub](https://jaabz.com/jobs/relocation)
 | Test Management Lead (Bybit EU) – Full Relocation to Vienna, Austria | Bybit | AUSTRIA | 2026-12-29 21:52 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338019-lead-quality-assurance-a-eu-mandarin-english-speaking) |
 | Server Systems Administrator (Hosting) - Madison, WI | Epic | United States | 2026-12-29 21:32 UTC | relocation | [Apply](https://jaabz.com/jobs/338003-server-systems-administrator) |
 | Mechanical Department Manager & Mechanical/Piping Manager – Industrial Engineering Leadership (Relocation Assistance Available) | Judge Direct Placement | United States | 2026-12-29 21:28 UTC | relocation | [Apply](https://jaabz.com/jobs/338001-mechanical-manager) |
-| Software Developer (Programming) – Madison, WI (Relocation Assistance) | Epic | United States | 2026-12-29 21:13 UTC | relocation | [Apply](https://jaabz.com/jobs/337996-software-engineer) |
-| Controls Engineer – Industrial Automation & Instrumentation (Relocation Assistance Available) | Judge Direct Placement | United States | 2026-12-29 21:10 UTC | relocation | [Apply](https://jaabz.com/jobs/337995-control-engineer) |
-| Human Resources Director (Iowa) | hunter+sage | United States | 2026-12-29 19:27 UTC | relocation | [Apply](https://jaabz.com/jobs/337941-human-resources-director) |
-| Business System Analyst (Payments & AI Automation) – AI-First Process Optimization | Exness | CYPRUS | 2026-12-29 19:01 UTC | relocation | [Apply](https://jaabz.com/jobs/337926-business-system-analyst-payments-ai-automation) |
-| Maintenance & Reliability Lead | rivan industries | UNITED KINGDOM | 2026-12-29 17:53 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/337898-maintenance-reliability-lead) |
-| SIEM Specialist for Space Security Operations Center | GMV | FRANCE | 2026-12-29 17:46 UTC | relocation | [Apply](https://jaabz.com/jobs/337893-siem-systems-engineer-a-paris) |
-| Forward Deployed Full-Stack Engineer | dex | UNITED KINGDOM | 2026-12-29 17:26 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/337875-forward-deployed-engineer) |
 
 ## About this file
 

@@ -41,10 +41,17 @@ Fresh **Relocation** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Relocation jobs from Jaabz
 
-_Auto-updated · UTC **2027-01-01 15:28** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
+_Auto-updated · UTC **2027-01-02 14:11** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Relocation hub](https://jaabz.com/jobs/relocation)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
+| Director of Human Resources & Organizational Development | mission-driven organization (name not specified in jd) | United States | 2027-01-02 12:02 UTC | relocation | [Apply](https://jaabz.com/jobs/339543-director-of-human-resources-organizational-development) |
+| Director of Human Resources & Organizational Development | jobot's client organization (name not specified in jd) | United States | 2027-01-02 11:48 UTC | relocation | [Apply](https://jaabz.com/jobs/339541-director-of-human-resources-organizational-development) |
+| Director of Human Resources & Organizational Development | Jobot | United States | 2027-01-02 10:29 UTC | relocation | [Apply](https://jaabz.com/jobs/339531-director-of-human-resources-organizational-development) |
+| Executive HR Director at Lower Columbia College | lower columbia college | United States | 2027-01-02 10:29 UTC | relocation | [Apply](https://jaabz.com/jobs/339530-executive-director-of-human-resources) |
+| Integration Advisor – Wealth Management Acquisitions (Austin, TX) | Jobot | United States | 2027-01-02 06:58 UTC | relocation | [Apply](https://jaabz.com/jobs/339485-business-data-operations-wealth-management) |
+| Senior PCB Design Engineer (Defense Technology) – Pacific Northwest | defense technology company (unspecified) | United States | 2027-01-01 22:43 UTC | relocation | [Apply](https://jaabz.com/jobs/339398-printed-circuit-board-design-engineer) |
+| Network Engineer (On-Site) – Healthcare Network Infrastructure | the guthrie clinic | United States | 2027-01-01 22:22 UTC | relocation | [Apply](https://jaabz.com/jobs/339395-engineer-network-it-infrastructure-full-time-on-site-binghamton) |
 | Talent Acquisition Specialist – Ontario Wood Products (Thunder Bay, ON) | Domtar | CANADA | 2027-01-01 14:20 UTC | relocation | [Apply](https://jaabz.com/jobs/339210-talent-acquisition-specialist-ontario-wood-products) |
 | Integration Advisor – Wealth Management Acquisitions (Austin, TX) | Jobot | United States | 2027-01-01 10:13 UTC | relocation | [Apply](https://jaabz.com/jobs/339162-business-data-operations-wealth-management) |
 | Integration Advisor – Wealth Management Acquisitions (Austin, TX) | Jobot | United States | 2027-01-01 10:10 UTC | relocation | [Apply](https://jaabz.com/jobs/339159-business-data-operations-wealth-management) |
@@ -53,13 +60,6 @@ _Auto-updated · UTC **2027-01-01 15:28** · showing **15** of 75 · [full diges
 | Senior Go Backend Engineer | adjoe | GERMANY | 2026-12-31 20:02 UTC | relocation | [Apply](https://jaabz.com/jobs/338914-senior-go-backend-developer-fmd) |
 | Full-Stack Software Engineer | manex | GERMANY | 2026-12-31 20:01 UTC | relocation | [Apply](https://jaabz.com/jobs/338913-software-engineer-fmd) |
 | Software Developer - Production Engineering | twentyfour industries | — | 2026-12-31 19:56 UTC | relocation | [Apply](https://jaabz.com/jobs/338907-production-engineering-software-developer) |
-| Full Stack Engineer (TypeScript) – AI Product Development | trg. | UNITED KINGDOM | 2026-12-31 15:29 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338794-product-engineer) |
-| Cyber Security Incident Response Analyst (Prague, Czech Republic) | merck & co., inc. (merck sharp & dohme llc) | CZECHIA | 2026-12-31 15:28 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338790-incident-response-analyst) |
-| Senior Security Engineer (Application Security) – AI & Cloud-Native Security | Manychat | NETHERLANDS | 2026-12-31 15:28 UTC | relocation | [Apply](https://jaabz.com/jobs/338788-senior-application-security-engineer) |
-| Software Developer Training Program (Entry-Level) – Relocation Required | Dev10 | United States | 2026-12-31 14:33 UTC | relocation | [Apply](https://jaabz.com/jobs/338780-entry-level-software-developer) |
-| Product Integration Engineer (Radio Verification Engineer) - RF Test Solutions Development | Ericsson | ESTONIA | 2026-12-31 12:46 UTC | relocation | [Apply](https://jaabz.com/jobs/338767-test-product-integration-engineer) |
-| Lifecycle Marketing Lead (Email & SMS Campaigns) – Klaviyo & Knock Specialist | superpower | United States | 2026-12-31 10:50 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338755-lifecycle-lead) |
-| Social Media Ads Manager (Paid Social Specialist) – Malta | immense group | MALTA | 2026-12-31 10:50 UTC | relocation | [Apply](https://jaabz.com/jobs/338754-social-media-ads-manager) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
